@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jkarpiak.NAIT\\OneDrive - NAIT\\Documents\\Courses\\2026\\Winter\\SDEV2301\\Lessons\\Module 1\\Lesson 02\\Lesson2CSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A70DCD-3E8F-4556-9462-6461211AB43B}|Lesson2CSharp\\Lesson2CSharp.csproj|c:\\users\\jkarpiak.nait\\onedrive - nait\\documents\\courses\\2026\\winter\\sdev2301\\lessons\\module 1\\lesson 02\\lesson2csharp\\lesson2csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A70DCD-3E8F-4556-9462-6461211AB43B}|Lesson2CSharp\\Lesson2CSharp.csproj|solutionrelative:lesson2csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jkarpiak.NAIT\\OneDrive - NAIT\\Documents\\Courses\\2026\\Winter\\SDEV2301\\Lessons\\Module 1\\Lesson 02\\Lesson2CSharp\\Lesson2CSharp\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson2CSharp\\Program.cs",
+              "ToolTip": "C:\\Users\\jkarpiak.NAIT\\OneDrive - NAIT\\Documents\\Courses\\2026\\Winter\\SDEV2301\\Lessons\\Module 1\\Lesson 02\\Lesson2CSharp\\Lesson2CSharp\\Program.cs",
+              "RelativeToolTip": "Lesson2CSharp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T20:01:56.79Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
